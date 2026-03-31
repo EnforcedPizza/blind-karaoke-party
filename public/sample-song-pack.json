@@ -1,0 +1,28 @@
+{
+  "name": "My Custom Pack",
+  "updatedAt": "2026-03-30",
+  "songs": [
+    {
+      "id": "my-karaoke-track",
+      "kind": "audio",
+      "title": "My Karaoke Track",
+      "artist": "Upload Your Own",
+      "category": "Custom",
+      "year": 2024,
+      "description": "Use a same-origin or hosted MP3/OGG karaoke backing track you have rights to use.",
+      "difficulty": "Medium",
+      "energy": 3,
+      "hint": "Replace the lyrics, range, and URL with your own data.",
+      "melodyRange": [52, 72],
+      "duration": 72,
+      "audioUrl": "/audio/my-karaoke-track.mp3",
+      "backingVocalUrl": "/audio/my-karaoke-track-guide.mp3",
+      "youtubeUrl": "https://www.youtube.com/watch?v=replace-me",
+      "lyrics": [
+        { "time": 0, "text": "First lyric line" },
+        { "time": 8, "text": "Second lyric line" },
+        { "time": 16, "text": "Third lyric line" }
+      ]
+    }
+  ]
+}
